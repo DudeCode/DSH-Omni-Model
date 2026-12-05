@@ -1,0 +1,14 @@
+# Dependencies and local tooling
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+!.env.example
+
+# Local exploration and upstream reference copies
+notes/
+
+# Package archives
+*.tgz

@@ -1,0 +1,4 @@
+# dsh-omni-model: 聚合模型选择器（模型名一级，provider 二级）
+- insert:
+    - id: omni-model
+      name: dsh-omni-model
