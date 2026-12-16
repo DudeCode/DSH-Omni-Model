@@ -1,6 +1,6 @@
 # DSH Omni Model
 
-![插件版本](https://img.shields.io/badge/version-0.1.0-blue) ![DSH 适配版本](https://img.shields.io/badge/DSH-0.2.2--rc.5-5865F2)
+![插件版本](https://img.shields.io/badge/version-0.1.1-blue) ![DSH 适配版本](https://img.shields.io/badge/DSH-0.2.2--rc.5-5865F2)
 
 DSH 模型选择增强插件。把分散在各个渠道中的同一模型聚合到一起，按「公司 → 模型 → 渠道」快速查找与切换。
 
@@ -46,7 +46,7 @@ dsh plugin --profile desktop add "D:/Plugins/dsh-omni-model"
 
 | 项目 | 版本 / 状态 |
 | --- | --- |
-| 插件版本 | **0.1.0** |
+| 插件版本 | **0.1.1** |
 | 当前适配的 DSH 版本 | **0.2.2-rc.5** |
 | 已使用环境 | Windows · DSH Desktop |
 | 其他 DSH 版本与平台 | 尚未验证 |
