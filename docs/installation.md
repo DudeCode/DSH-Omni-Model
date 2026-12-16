@@ -6,7 +6,7 @@
 
 ### 1. 准备插件目录
 
-将本项目保存到固定位置，例如 `D:/Plugins/dsh-omni-model`。目录需要包含 [package.json](package.json)、[cordis.patch.yml](cordis.patch.yml) 和 [lib](lib/)；客户端文件已经构建好，无需另行编译。
+将本项目保存到固定位置，例如 `D:/Plugins/dsh-omni-model`。目录需要包含 [package.json](../package.json)、[cordis.patch.yml](../cordis.patch.yml) 和 [lib](../lib/)；客户端文件已经构建好，无需另行编译。
 
 ### 2. 安装到 profile
 
@@ -43,15 +43,8 @@ macOS/Linux: ~/.dsh/profiles/desktop/
 }
 ```
 
-4. 在 profile 的 cordis.patch.yml 中追加以下内容；已有相同条目时不要重复添加：
-
-```yaml
-- insert:
-    - id: omni-model
-      name: dsh-omni-model
-```
-
-5. 重新打开 DSH Desktop，进入会话查看模型菜单。
+4. 插件包自带 `omni-model` 注册项。若此前在 profile 的 `cordis.patch.yml` 中手动添加过同名 `insert` 条目，启用 bundle 后移除该旧条目，避免重复注册。
+5. 重新打开 DSH Desktop，点击会话输入框旁的模型按钮，再点「模型」查看聚合列表。
 
 手动复制的包可能被后续包管理操作清理，执行 profile 依赖更新后应检查它是否仍在。
 
